@@ -1,0 +1,6 @@
+# Node/Netlify project ignores
+node_modules/
+.netlify/
+.DS_Store
+.env
+*.log
