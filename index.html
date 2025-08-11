@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Investigador Gremial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Investigador Gremial: ingresa tu correo y redacta un prompt para análisis sectorial." />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">🔎</div>
+        <h1>Investigador Gremial</h1>
+      </div>
+      <p class="tagline">Una forma simple de explorar insights del sector. Sin complicaciones, solo escribe.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <form class="ig-form" action="/submit" method="post">
+        <div class="field">
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="tucorreo@empresa.com" required />
+          <small class="hint">Cuando el correo sea válido, podrás escribir tu prompt.</small>
+        </div>
+
+        <div class="prompt" aria-live="polite">
+          <div class="field">
+            <label for="prompt">Tu prompt</label>
+            <textarea id="prompt" name="prompt" rows="6" placeholder="Ej: Realiza un análisis DOFA del mercado de arrendamiento en Bogotá..." required></textarea>
+          </div>
+
+          <div class="actions">
+            <button class="btn" type="submit">Enviar</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="mini-faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Preguntas rápidas</h2>
+      <ul>
+        <li><strong>¿Necesito instalar algo?</strong> No, funciona con HTML/CSS en Netlify y Functions en Node.</li>
+        <li><strong>¿Cuándo aparece el prompt?</strong> Cuando el correo es válido.</li>
+        <li><strong>¿Qué sucede al enviar?</strong> Se procesa en el backend, se guarda y te llegará un correo con el resultado.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <small>© 2025 Investigador Gremial</small>
+    </div>
+  </footer>
+</body>
+</html>

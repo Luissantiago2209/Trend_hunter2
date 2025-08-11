@@ -1,0 +1,15 @@
+[build]
+  functions = "netlify/functions"
+  publish = "."
+
+[functions]
+  node_bundler = "esbuild"
+  external_node_modules = []
+  included_files = []
+
+# Redirect form POST to Netlify Function
+[[redirects]]
+  from = "/submit"
+  to = "/.netlify/functions/submit"
+  status = 307
+  force = true
